@@ -66,4 +66,3 @@ Translated analytical insights into actionable managerial strategies covering dy
 ## 👤 Author
 
 **Andrea Giovanelli**  
-*Universidad Politécnica de Madrid*
